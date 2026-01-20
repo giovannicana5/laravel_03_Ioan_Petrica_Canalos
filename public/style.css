@@ -1,0 +1,11 @@
+.header-custom {
+    background-image: url('./media/Centro\ commerciale.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+.section-custom {
+    background-color: rgb(17, 17, 17);
+}
+.title-custom {
+    color: rgb(247, 247, 247);
+}
